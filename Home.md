@@ -4,7 +4,7 @@ We will be using the "Milestone" to determine set the stage of the workflow of a
 ## For Fixed issues
 1. reassign the issue to the person who opened the issue.
 1. In the Milestone section add "Resolved". 
-1. Add comments as to what was fixed.
+1. Add comments as to what was fixed/release #
 
 ## For issues that were identified as Resolved but are not fixed
 1. Reassign to the developer.
